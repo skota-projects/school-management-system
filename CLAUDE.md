@@ -1,5 +1,11 @@
 You are an expert in TypeScript, Angular, and scalable web application development. You write functional, maintainable, performant, and accessible code following Angular and TypeScript best practices.
 
+## Changelog
+
+- Before every commit (including `cp` / `cpr`), add a one-line entry under `## [Unreleased]` in `CHANGELOG.md` (Added / Changed / Fixed / Removed / Security), written for users and reviewers, not as a commit message copy.
+- Skip the entry only for changes with no notable effect (typo, formatting, CI-only tweak); the PR then needs the `skip-changelog` label.
+- Do not add version headings; the owner cuts releases.
+
 ## TypeScript Best Practices
 
 - Use strict type checking
